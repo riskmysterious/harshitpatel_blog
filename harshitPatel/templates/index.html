@@ -1,0 +1,111 @@
+{% load static %}
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block css_file %}
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    {% endblock %}
+
+</head>
+
+
+<body>
+    {% block nav %}
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><a href="{% url 'index' %}">Harshit</a></div>
+            <ul class="nav-links">
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About</a></li>
+                <li><a href="{% url 'blog' %}">Blog</a></li>
+                <li><a href="{% url 'community' %}">join community</a></li>
+                <li><a href="{% url 'tool' %}">HarsAI</a></li>
+                <li><a href="{% url 'signup' %}" class="cta-button">Sign Up</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    {% endblock %}
+
+    {% block main %}
+
+    <section class="join-community">
+        <h2>Namaste</h2>
+        <p>Welcome to Harshit’s Platform — a space I’ve built for passionate hackers and learners to explore, exchange knowledge, and push cybersecurity forward.</p>
+        <button><a href="{% url 'signup' %}">join now</a></button>
+        <ul>
+            <li>🔒 Exchange ideas.</li>
+            <li>🧠 Explore vulnerabilities responsibly.</li>
+            <li>💬 Chat. Share. Grow.</li>
+        </ul>
+    </section>
+    
+    <section class="harshit-tool">
+        <h2>Tool</h2>
+        <h4> - information Gathering</h4>
+    <ul>
+        <li><a href="#">Js endpoint finder</a></li>
+    </ul>
+    </section>
+
+    <section class="latest-blog">
+        <h2>Latest Blog</h2>
+           <ul>
+        <li><a href="#">Understanding SQL Injection: A Comprehensive Guide</a></li>
+        <li><a href="#">Top 10 Web Application Vulnerabilities in 2024</a></li>
+        <li><a href="#">A Beginner's Guide to Ethical Hacking</a></li>
+        <li><a href="#">How to Secure Your Web Applications Effectively</a></li>
+        <li><a href="#">The Role of AI in Cybersecurity: Opportunities and Risks</a></li>
+    </ul>
+
+
+    </section>
+    {% endblock %}
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>HarshitPatel</h3>
+                <p>A web security Platform</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">t</a>
+                    <a href="#">in</a>
+                    <a href="#">ig</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="{% url 'index' %}">Home</a>
+                <a href="{% url 'about' %}">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📧 harshitp1971@gmail.com</p>
+                <p>📞 +91 8595631782</p>
+                <p>📍 gurugram 122001</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 harshitPatel All rights reserved.</p>
+        </div>
+    </footer>
+
+    {% block scripts %}
+    <script src="{% static 'js/index.js' %}"></script>
+    {% endblock %}
+
+</body>
+
+</html>

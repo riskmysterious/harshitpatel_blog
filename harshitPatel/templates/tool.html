@@ -1,0 +1,18 @@
+{% extends "index.html" %}
+{% load static %}
+{% block css_file %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+<link rel="stylesheet" href="{% static 'css/tool.css' %}">
+{% endblock %}
+{% block main %}
+<section class="search-bar">
+    <h2>HarsAI - Our Most advance cybersecurity AI</h2>
+    <div class="container">
+    <form action="{% url 'tool' %}" method="get">
+        <input type="text" name="query" placeholder="Enter domain or URL" required>
+        <button type="submit">Search</button>
+    </form>
+    </div>
+</section>
+
+{% endblock %}

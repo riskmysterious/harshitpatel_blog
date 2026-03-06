@@ -1,0 +1,15 @@
+{% extends 'index.html' %}
+{% load static %}
+{% block css_file %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}?v={{ now|date:'U' }}">
+<link rel="stylesheet" href="{% static 'css/error.css' %}?v={{ now|date:'U' }}">
+{% endblock %}
+{% block main %}
+<div class="error-container">
+    <h1>Error 403</h1>
+    <p>{{ message }}</p>
+    <a href="{% url 'login' %}" class="home-btn">login</a>
+
+</div>
+
+{% endblock %}

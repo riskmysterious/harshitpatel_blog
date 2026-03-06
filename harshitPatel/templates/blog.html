@@ -1,0 +1,38 @@
+{% extends "index.html" %}
+{% load static %}
+{% block css_file %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+<link rel="stylesheet" href="{% static 'css/blog.css' %}">
+{% endblock %}
+{% block main %}
+<section class="latest-blog">
+    <h2>Comming Soon</h2>
+    <ul>
+        <li><a href="#">Understanding SQL Injection: A Comprehensive Guide</a></li>
+    </ul>
+</section>
+
+<section class="latest-blog">
+    <h2>Latest Blog Posts</h2>
+    <ul>
+        <li><a href="#">Understanding SQL Injection: A Comprehensive Guide</a></li>
+        <li><a href="#">Top 10 Web Application Vulnerabilities in 2024</a></li>
+        <li><a href="#">A Beginner's Guide to Ethical Hacking</a></li>
+        <li><a href="#">How to Secure Your Web Applications Effectively</a></li>
+        <li><a href="#">The Role of AI in Cybersecurity: Opportunities and Risks</a></li>
+    </ul>
+</section>
+<section class="latest-blog">
+    <h2>Previous</h2>
+    <ul>
+        <li><a href="#">Understanding SQL Injection: A Comprehensive Guide</a></li>
+        <li><a href="#">Top 10 Web Application Vulnerabilities in 2024</a></li>
+        <li><a href="#">A Beginner's Guide to Ethical Hacking</a></li>
+        <li><a href="#">How to Secure Your Web Applications Effectively</a></li>
+        <li><a href="#">The Role of AI in Cybersecurity: Opportunities and Risks</a></li>
+    </ul>
+</section>
+
+
+
+{% endblock %}

@@ -1,0 +1,136 @@
+/* Base styling */
+.search-bar {
+    padding: 5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 8px;
+    margin: 1.5rem auto;
+    max-width: 700px;
+}
+
+.search-bar h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.container form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.container input {
+    flex: 1 1 250px;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s ease;
+    min-width: 0; /* Prevents input from overflowing */
+}
+
+.container input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+}
+
+.container button {
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #007BFF;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    white-space: nowrap; /* Prevents button text from wrapping */
+}
+
+.container button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Tablet adjustments */
+@media (max-width: 768px) {
+    .search-bar {
+        margin: 1rem auto;
+    }
+    
+    .search-bar h2 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+    
+    .container form {
+        gap: 0.8rem;
+    }
+    
+    .container input {
+        flex: 1 1 200px;
+        font-size: 0.9rem;
+    }
+    
+    .container button {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+    .search-bar {
+        padding: 4rem 0.75rem;
+        margin: 0.5rem auto;
+    }
+    
+    .search-bar h2 {
+        font-size: 1.1rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .container form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+    
+    .container input {
+        width: 100%;
+        padding: 0.7rem 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .container button {
+        width: 100%;
+        padding: 0.7rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+    .search-bar {
+        padding: 4rem 0.5rem;
+    }
+    
+    .search-bar h2 {
+        font-size: 1rem;
+    }
+    
+    .container input,
+    .container button {
+        padding: 0.65rem 0.7rem;
+        font-size: 0.85rem;
+    }
+}

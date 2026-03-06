@@ -1,0 +1,40 @@
+{% extends "index.html" %}
+{% load static %}
+{% block main %}
+
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>I’m Harshit Patel — a cybersecurity enthusiast and vulnerability researcher who focuses on web application
+          and API security. I enjoy digging into complex systems to uncover logic issues, authentication/authorization
+          flaws, insecure deserialization, and other vulnerabilities that traditional scanners often miss.</p>
+        <p>My approach blends methodical manual testing with pragmatic automation: I use proxying, custom scripts, and
+          tooling to scale reconnaissance while validating impact through reproducible exploits and proof-of-concepts. I
+          document findings with clear reproduction steps, risk assessment, and prioritized remediation recommendations
+          so engineering teams can act quickly</p>
+        <p>I actively participate in bug bounty programs and responsible disclosure to sharpen my skills and stay
+          current with emerging threats. I’m particularly interested in API authorization flows, token management,
+          rate-limiting bypasses, and secure deployment/configuration practices.
+
+          If you’re looking to strengthen application security posture, perform focused API penetration tests, or get
+          concise remediation guidance after a security assessment — let’s connect.</p>
+          <h3>my SKill</h3>
+          <p>Web application testing · API security · Authentication & authorization testing · OWASP Top 10 · Bug bounty · Recon & fuzzing · Manual exploitation · Proof of concept · Responsible disclosure · Automation & scripting</p>
+          <h3>Programming Language</h3>
+          <ul>
+            <li>Python</li>
+            <li>Javascript</li>
+            
+          </ul>
+      </div>
+      <div class="owner-image">
+        <img src="{% static 'images/about.jpeg' %}" alt="Business Owner">
+        <div class="owner-badge">
+          <h3>Harshit Patel</h3>
+          <p>cybersecurity enthusiast</p>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
